@@ -77,16 +77,15 @@ had faith
 
 对比的信号结构
 	对比在六选二题目中考察方式很多样，最容易识别的是题干中出现对比关系的信号词，可以按照不同词性来分类记忆，如:
-名词:(悖论)paradox,(分歧)conflict,(不同)difference,(转变)shif,(背离)departure,(反转)
-reversal
-(相反)opposit，(例外)exception
-连词:whereas,while
-rii: far from, unlike, compared to, contrary to, different from, at odds with, in contrast to, by contrast
+	名词:(悖论)paradox,(分歧)conflict,(不同)difference,(转变)shif,(背离)departure,(反转)reversal
+	(相反)opposit，(例外)exception
+	连词:whereas,while
+	介词短语: far from, unlike, compared to, contrary to, different from, at odds with, in contrast to, by contrast
 
 
 ![[Pasted image 20261124120126.png]]
 
-at odds with
+特别注意at odds with
 
 ![[Pasted image 20261124120508.png]]
 
