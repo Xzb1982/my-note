@@ -74,7 +74,14 @@ had faith
 	furthermore, moreover, even, all the more , go so far as to 
 	outright , downright这两个副词也可以表示递进结构提示程度的递进上升或下降
 	注意==outright和downright要和even作区分,前者的程度是最高的、最极端的，但是even只是更往上一级走==
-	
+
+对比的信号结构
+	对比在六选二题目中考察方式很多样，最容易识别的是题干中出现对比关系的信号词，可以按照不同词性来分类记忆，如:
+名词:(悖论)paradox,(分歧)conflict,(不同)difference,(转变)shif,(背离)departure,(反转)
+reversal
+(相反)opposit，(例外)exception
+连词:whereas,while
+rii: far from, unlike, compared to, contrary to, different from, at odds with, in contrast to, by contrast
 
 
 ![[Pasted image 20261124120126.png]]
