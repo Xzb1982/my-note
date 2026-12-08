@@ -63,6 +63,20 @@ had faith
 ![[Pasted image 20261124115341.png]]
 ![[Pasted image 20261124115946.png]]
 
+并列的信号结构
+	and ,also ,what's more, in addition, not only... but also...
+	==**分号也是并列，但是冒号不是，冒号表解释关系**==
+	表并列关系时，句意往往等价（再比如同位语结构）
+	而且并列关系还要和罗列作区分：
+		==**在罗列里面，往往需要提供新信息，不和已知信息完全相容，但是属于同一个范畴**==
+
+递进的信号结构
+	furthermore, moreover, even, all the more , go so far as to 
+	outright , downright这两个副词也可以表示递进结构提示程度的递进上升或下降
+	注意==outright和downright要和even作区分,前者的程度是最高的、最极端的，但是even只是更往上一级走==
+	
+
+
 ![[Pasted image 20261124120126.png]]
 
 at odds with
