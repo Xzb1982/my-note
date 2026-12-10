@@ -2,9 +2,34 @@
 
 ![[Pasted image 20261210093322.png]]
 
+在ETS考试里面，一般而言随着时间推移，社会会越来越好，越来越进步；那么这会导致仅仅只有时间的先后，也可能出现对比关系
+	例如：“之前”:once, previous, early. formerly
+	“目前/最近”:current, recently, now, today
+	“之后”:later, future
+	表示事情发展顺序的:initially.first,then.next
+此外，表示状态不同的表达也能提示对比，如:
+	“不再/直到”:nolonger,until
+	“偶尔”:sometimes.occasional
+==**谓语时态和选项时态不一样的时候一定要注意**==，因为这也有可能代表时间/先后顺序
+
+
+
 ![[Pasted image 20261210093328.png]]
 
-==**谓语时态和选项时态不一样的时候一定要注意**==
+让步关系的信号词（“虽然，即便”）：
+	although
+	even though
+	notwithstanding
+	despite
+	albeit
+	while
+	for all/in spite of
+	as (* 引导倒装句时)
+	to be sure
+	admittedly
+注意even
+	在同义关系中可以表示递进，反义关系中可以表示让步(“即使”)。
+	如果even表示取反，可以用although替代一下，看一下能不能句意通顺
 
 ![[Pasted image 20261210095001.png]]
 
