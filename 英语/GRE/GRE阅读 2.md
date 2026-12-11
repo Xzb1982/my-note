@@ -62,7 +62,7 @@ of the passage as a whole?
 	如果观点句处在E层次，那么句子在功能上为事实，发挥支持证明主旨句的作用。
 
 
-主旨句抓什么词？
+主旨句抓什么词？也就是说主旨句在文段的哪
 		==**大原则:作者视角(动词必须是作者可以发出的动作)==**
 	**==有情感色彩词:(思考是否有对应的作者立场)==**
 			1. **==认为：propose, argue, believe, claim, contend, conclude...//support, confirm,==**
