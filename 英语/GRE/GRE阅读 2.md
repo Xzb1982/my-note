@@ -72,19 +72,7 @@ of the passage as a whole?
 			4. **==remedy, correct,revise ...==**
 			5. **==evaluate, critique, assess, respond, analyze ...==**
 			6. **==defend, trace/chronicle, reconcile, synthesize, clarify, resolve...**==
-	==**主旨题选项分析一抽象名词:==**
-		**==单纯观点(看不出具体逻辑关系)perspective, understanding, position, point==**
-		**==view, belief, argument, assertion, contention, interpretation,==**
-		**==推论==**
-		**==speculation, conjecture, significance, projection ...==**
-		**==找原因==**
-		**==explanation, hypothesis, theory, model, mechanism, alternative（既包含了观点，也包含了原因的可能的解释）==**
-		**==找结果==**
-		**==consequence, impact, effect, implication==**
-		**==事实==**
-		**==phenomenon, event, discovery, finding==**
-		**==问题解决==**
-		**==problem, solution, efforts**==
+	
 
 ![[Pasted image 20261113093713.png]]
 
