@@ -67,3 +67,43 @@ GRE阅读的本质是边读边预测
 		语义方向改变
 		对主线的影响:由前后的比重决定
 	6.【让步妥协类】
+		小明好懒。虽然他性格确实挺好，但是这依旧无法掩盖他眼里没活儿的习惯。
+			主线内容+让步妥协+转回主线
+			语义方向不变
+	表示强转的提示词
+		逻辑标志词:引用观点+转折词
+			(but/yet/however/nonetheless/nevertheless/, though
+		功能预判词
+			challenge/refute/question/undermine/call into question/run contrary to/cast doubt on a view
+		位置:段首，段中
+	表示削弱的提示词
+		weaken/qualify
+		逻辑标志词:引用观点+转折词
+			(but/yet/however/nonetheless/nevertheless/, though,
+		位置:段中
+	表示「怪事」的提示词
+		逻辑标志词:事实+转折词
+		功能预判词:describe a paradox/unexpected/phenomenon/surprise/anomaly/puzzle
+		位置:段首
+	表示「话题方向转折」的提示词
+		逻辑标志词:事实/作者观点+转折词
+		(but/yet/however/nonetheless/nevertheless/, though,
+		位置:段首，段中
+	
+
+
+让步妥协关系
+	1.妥协
+		尽管对方辩友说的非常有道理，但是我还是坚持我方立场。
+	2.辅助构成怪事
+		尽管小明长得很帅。但他总也找不到女朋友
+	让步关系的标志词
+		句内
+			although, though, even though/if/as, despite,in spite of, for all, while, (whereas)
+			Although A.., B...；A是让步，B是转折。
+		句间
+			It is true that, True, Of course, Certainly, Surely,
+			It is not to deny that, Admittedly,
+			sb.admit/acknowledge/accept/concede
+			It's true that A... But B....    A是让步，B是转折。
+			
