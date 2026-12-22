@@ -1,8 +1,28 @@
 {
   "recentFiles": [
     {
+      "basename": "Linear Regression",
+      "path": "数学建模与统计学/统计学/Linear Regression.md"
+    },
+    {
+      "basename": "Model Specification",
+      "path": "数学建模与统计学/统计学/Model Specification.md"
+    },
+    {
+      "basename": "Model Building techniques & Data Issues",
+      "path": "数学建模与统计学/统计学/Model Building techniques & Data Issues.md"
+    },
+    {
+      "basename": "自相关问题",
+      "path": "数学建模与统计学/统计学/自相关问题.md"
+    },
+    {
       "basename": "多元线性回归的基本假定",
       "path": "数学建模与统计学/统计学/多元线性回归的基本假定.md"
+    },
+    {
+      "basename": "多元线性回归的基本假定",
+      "path": "数学建模与统计学/统计学/多元线性回归的基本假定.pdf"
     },
     {
       "basename": "IELTS补充资料Malaysia和Indonesia",
@@ -51,22 +71,6 @@
     {
       "basename": "内生性问题",
       "path": "数学建模与统计学/内生性问题.md"
-    },
-    {
-      "basename": "自相关问题",
-      "path": "数学建模与统计学/统计学/自相关问题.md"
-    },
-    {
-      "basename": "Model Specification",
-      "path": "数学建模与统计学/统计学/Model Specification.md"
-    },
-    {
-      "basename": "Model Building techniques & Data Issues",
-      "path": "数学建模与统计学/统计学/Model Building techniques & Data Issues.md"
-    },
-    {
-      "basename": "Linear Regression",
-      "path": "数学建模与统计学/统计学/Linear Regression.md"
     },
     {
       "basename": "Probability and Statistics Background Material",
