@@ -1,6 +1,14 @@
 {
   "recentFiles": [
     {
+      "basename": "Foundation of the research",
+      "path": "数学建模与统计学/Foundation of the research.md"
+    },
+    {
+      "basename": "Probability and Statistics Background Material",
+      "path": "数学建模与统计学/统计学/Probability and Statistics Background Material.md"
+    },
+    {
       "basename": "Linear Regression",
       "path": "数学建模与统计学/统计学/Linear Regression.md"
     },
@@ -73,10 +81,6 @@
       "path": "数学建模与统计学/内生性问题.md"
     },
     {
-      "basename": "Probability and Statistics Background Material",
-      "path": "数学建模与统计学/统计学/Probability and Statistics Background Material.md"
-    },
-    {
       "basename": "高斯-马尔可夫假定",
       "path": "数学建模与统计学/统计学/高斯-马尔可夫假定.md"
     },
@@ -91,10 +95,6 @@
     {
       "basename": "GRE阅读3",
       "path": "英语/GRE/GRE阅读3.md"
-    },
-    {
-      "basename": "Foundation of the research",
-      "path": "数学建模与统计学/Foundation of the research.md"
     },
     {
       "basename": "GRE 句子等价",
