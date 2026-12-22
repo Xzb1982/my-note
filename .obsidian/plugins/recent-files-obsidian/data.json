@@ -5,6 +5,14 @@
       "path": "GRE阅读五.md"
     },
     {
+      "basename": "GRE阅读3",
+      "path": "英语/GRE/GRE阅读3.md"
+    },
+    {
+      "basename": "GRE阅读4",
+      "path": "英语/GRE/GRE阅读4.md"
+    },
+    {
       "basename": "多元线性回归的基本假定（合并整理版）",
       "path": "数学建模与统计学/统计学/多元线性回归的基本假定（合并整理版）.md"
     },
@@ -115,14 +123,6 @@
     {
       "basename": "GRE阅读 2",
       "path": "英语/GRE/GRE阅读 2.md"
-    },
-    {
-      "basename": "GRE阅读4",
-      "path": "英语/GRE/GRE阅读4.md"
-    },
-    {
-      "basename": "GRE阅读3",
-      "path": "英语/GRE/GRE阅读3.md"
     },
     {
       "basename": "GRE 句子等价",
