@@ -20,7 +20,7 @@ GRE阅读的本质是边读边预测
 		具体化展开，论据展开，原因展开:
 			for example,for instance;类比;引用"_ _ ” (具体化展开不必然有信号词)
 			evidence that...,research(==**论据展开必有信号词**==)
-			cause,leadto etc.(原因展开不必然有信号词)
+			cause,lead to etc.(原因展开不必然有信号词)
 		对比展开==**（对比≠转折）**==
 		Rather/Instead/Indeed (取同!!)
 			展开逻辑出现时，不必然存在以上展开逻辑提示词。

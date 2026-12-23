@@ -2,11 +2,23 @@
   "recentFiles": [
     {
       "basename": "GRE阅读五",
-      "path": "GRE阅读五.md"
+      "path": "英语/GRE/GRE阅读五.md"
     },
     {
       "basename": "GRE阅读3",
       "path": "英语/GRE/GRE阅读3.md"
+    },
+    {
+      "basename": "GRE阅读 2",
+      "path": "英语/GRE/GRE阅读 2.md"
+    },
+    {
+      "basename": "名词",
+      "path": "英语/名词.md"
+    },
+    {
+      "basename": "名词词组",
+      "path": "英语/名词词组.md"
     },
     {
       "basename": "GRE阅读4",
@@ -119,10 +131,6 @@
     {
       "basename": "高斯-马尔可夫假定",
       "path": "数学建模与统计学/统计学/高斯-马尔可夫假定.md"
-    },
-    {
-      "basename": "GRE阅读 2",
-      "path": "英语/GRE/GRE阅读 2.md"
     },
     {
       "basename": "GRE 句子等价",
