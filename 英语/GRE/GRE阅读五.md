@@ -137,3 +137,6 @@ Q：why does the author mention "小红每天早六点早起去图书馆学习�
 ![[b848d807bdbd05b369ba86afa21d1f26.jpg]]
 ：后面的意思指的是这个词在原文里面应该怎么呈现
 例如作者correct 引用观点，原文就应该是作者纠正引用观点并且提出自己的观点
+
+这里的however是关于原因的
+![[Pasted image 20261225102444.png]]
