@@ -230,7 +230,7 @@
 			同向:论点/论据题(加强/削弱推理题)多与因果相关
 			同向:类比逻辑
 			反向:对比逻辑
-			According to the passage, X had which of the following effects for...?Which of the following is most similar to/is most closely analogous to/most closelyparallels X?
+			According to the passage, X had which of the following effects for...?Which of the following is most similar to/is most closely analogous to/most closely parallels X?
 		解决思路
 			题干分析:捕捉题干的“视角”和“逻辑词”提示词，明确信息题类型，提前对选项形成预期
 			定位:
