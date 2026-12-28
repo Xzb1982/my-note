@@ -138,5 +138,31 @@ Q：why does the author mention "小红每天早六点早起去图书馆学习�
 ：后面的意思指的是这个词在原文里面应该怎么呈现
 例如作者correct 引用观点，原文就应该是作者纠正引用观点并且提出自己的观点
 
+主旨/目的题选项中有情感色彩词:(思考是否有对应的作者立场)
+	 选这个，说明作者支持/提出观点
+		 propose, argue...//support, confirm, argue for, advocate, affirm
+	 选这个，说明作者质疑某个观点
+		challenge, question, call into question, argue against, refute（反驳，驳斥）, cast doubt on, weaken, undermine（削弱）
+	qualify
+		 选这个，说明作者在调整前面观点的极端程度
+	remedy补救, correct, revise修正
+		 选这个，说明有一个不健全的观点;作者质疑，并补全了这个观点
+	evaluate, critique评论, assess, respond, analyze·..
+		 选这个，说明作者有观点(支持or反对)
+	defend捍卫:
+		选这个，首先有引用观点(第一层)，其次这个观点遭到了质疑(第二层)，最后作者反驳第二层的反驳(即，捍卫开头被质疑的观点观点)(第三层)
+	reconcile调和:选这个，说明呈现多个观点，作者认为都有可取之处
+	tace,chronicle追溯:选这个，说明文章以时间线发展
+	synthesize整合:选这个，有多个观点，作者总结成一个观点
+	clarify澄清:选这个，首先存在ambiguity，作者进一步阐释
+	resolve解决:选这个，出现了一个问题，并且这个问题被解决了
+
 这里的however是关于原因的
 ![[Pasted image 20261225102444.png]]
+2.1 事实。引用观点认为是原因A导致事实。However，不是因为原因A。——强转；对应选项challenge/reject
+
+2.2 事实。引用观点认为是原因A导致事实。However，不是因为原因A，而是因为原因B（观点）——however强转；对应选项revise/correct
+
+2.4 事实。原因A（观点）。However，还有原因B（观点）——补充
+
+不会出现：怪事类转折（一般出现在段首引出话题），话题转向转折
