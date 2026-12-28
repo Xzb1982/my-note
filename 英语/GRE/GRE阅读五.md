@@ -79,19 +79,7 @@ GRE的题型，就是主旨题/目的题和细节题
 			sb.admit/acknowledge/accept/concede
 			It's true that A... But B....    A是让步，B是转折。
 
-==**主旨题选项所暗含的信息:==**
-	**==单纯观点(看不出具体逻辑关系)**==
-		perspective, understanding, position, point view, belief, argument, assertion, contention, interpretation,
-	**==推论==**
-		**==speculation, conjecture, significance, projection ...==**
-	**==需要回到原文找原因==**
-		**==explanation, hypothesis, theory, model, mechanism, alternative（既包含了观点，也包含了原因的可能的解释）==**
-	**==找结果==**
-		**==consequence, impact, effect, implication==**
-	**==事实==**
-		**==phenomenon, event, discovery, finding==**
-	**==问题解决==**
-		**==problem, solution, efforts**==
+
 
 论据信号词evidence：
 	实验类论据：
@@ -116,8 +104,6 @@ GRE：
 转折之后，提供的信息点很多
 转折之后，和前面一个的信息是错位的
 
-![[d6ef4ce986a3f067d0a3c70337cc2f51.jpg]]
-
  框架题：
 
 小红学习很勤奋。for example, 她每天早六点早起去图书馆学习。
@@ -138,25 +124,7 @@ Q：why does the author mention "小红每天早六点早起去图书馆学习�
 ：后面的意思指的是这个词在原文里面应该怎么呈现
 例如作者correct 引用观点，原文就应该是作者纠正引用观点并且提出自己的观点
 
-主旨/目的题选项中有情感色彩词:(思考是否有对应的作者立场)
-	 选这个，说明作者支持/提出观点
-		 propose, argue...//support, confirm, argue for, advocate, affirm
-	 选这个，说明作者质疑某个观点
-		challenge, question, call into question, argue against, refute（反驳，驳斥）, cast doubt on, weaken, undermine（削弱）
-	qualify
-		 选这个，说明作者在调整前面观点的极端程度
-	remedy补救, correct, revise修正
-		 选这个，说明有一个不健全的观点;作者质疑，并补全了这个观点
-	evaluate, critique评论, assess, respond, analyze·..
-		 选这个，说明作者有观点(支持or反对)
-	defend捍卫:
-		选这个，首先有引用观点(第一层)，其次这个观点遭到了质疑(第二层)，最后作者反驳第二层的反驳(即，捍卫开头被质疑的观点观点)(第三层)
-	reconcile调和:选这个，说明呈现多个观点，作者认为都有可取之处
-	tace,chronicle追溯:选这个，说明文章以时间线发展
-	synthesize整合:选这个，有多个观点，作者总结成一个观点
-	clarify澄清:选这个，首先存在ambiguity，作者进一步阐释
-	resolve解决:选这个，出现了一个问题，并且这个问题被解决了
-	reiterate重申，重述
+
 
 需要补充的逻辑词：
 	nonetheless，不过，尽管如此（表示让步）
@@ -171,3 +139,7 @@ Q：why does the author mention "小红每天早六点早起去图书馆学习�
 2.4 事实。原因A（观点）。However，还有原因B（观点）——补充
 
 不会出现：怪事类转折（一般出现在段首引出话题），话题转向转折
+
+
+注意在选择选项时，==**维度优先**==，一定要在说同一件事情
+
