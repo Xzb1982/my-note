@@ -156,6 +156,11 @@ Q：why does the author mention "小红每天早六点早起去图书馆学习�
 	synthesize整合:选这个，有多个观点，作者总结成一个观点
 	clarify澄清:选这个，首先存在ambiguity，作者进一步阐释
 	resolve解决:选这个，出现了一个问题，并且这个问题被解决了
+	reiterate重申，重述
+
+需要补充的逻辑词：
+	nonetheless，不过，尽管如此（表示让步）
+	nevertheless，然而，不过
 
 这里的however是关于原因的
 ![[Pasted image 20261225102444.png]]
