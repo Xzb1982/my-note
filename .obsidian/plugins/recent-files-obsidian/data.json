@@ -5,12 +5,16 @@
       "path": "GRE阅读 6.md"
     },
     {
-      "basename": "GRE阅读五",
-      "path": "英语/GRE/GRE阅读五.md"
+      "basename": "GRE阅读4",
+      "path": "英语/GRE/GRE阅读4.md"
     },
     {
       "basename": "GRE阅读3",
       "path": "英语/GRE/GRE阅读3.md"
+    },
+    {
+      "basename": "GRE阅读五",
+      "path": "英语/GRE/GRE阅读五.md"
     },
     {
       "basename": "GRE阅读 2",
@@ -23,10 +27,6 @@
     {
       "basename": "名词词组",
       "path": "英语/名词词组.md"
-    },
-    {
-      "basename": "GRE阅读4",
-      "path": "英语/GRE/GRE阅读4.md"
     },
     {
       "basename": "多元线性回归的基本假定（合并整理版）",

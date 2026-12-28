@@ -116,8 +116,11 @@
 				 position/perspective/interpretation/
 				point/understanding/conjecture/
 				speculation/implication/significance
-				state an implication that explains XXX discovery (事 ) / predict the
-				consequence (consequence  implication观点)
+				state an implication that explains XXX discovery (事实 ) / predict the
+				consequence (consequence即 implication观点)
+	推论和展开的区别
+		==**事实+观点 = 事实+推论==**
+		**==观点+事实 = 观点+展开**==
 	让步
 		功能：方向相同，程度取反（即削弱）
 			比如：不断提升的教育并未给黑人带来全面的赋能。（负向） 
@@ -133,6 +136,51 @@
 	转折
 		因为转折和作者观点有关，所以最重要
 		转折的五大类：补充削弱强转，怪事类（一般出现在段首）和话题转向
+		功能
+			![[Pasted image 20261228141838.png]]
+		区分怪事类转折和话题转换类
+			(but前后都换了维度):
+				怪事逻辑下:转折前信息的对立面与转折后的信息可以形成常识下的因果关系。
+				比如:“小明好懒”的对立面“小明很勤奋”与“小明每次任务的KPI完成率都是第一"是==**常识下的因果逻辑关系。==**
+		具体内容
+			1.【强转折】很多人说小明懒。其实人特别勤快。
+				==**观点方向强转**==，==**大概率构成文章主线**==
+				基本结构：引用观点+(让步)+强转
+			2.【削弱前面观点的强度】小明好懒。但是，我发现如果活儿实在没人干，他还是会去干的。
+				转折后观点方向不变，但削弱引用观点强度
+			3.【补充】小明好懒。但除了懒，他还特别小气。
+				转折后是对已有信息做补充
+				对主线的影响:由前后的比重决定
+			4.【怪事类，吸引读者阅读】小明好懒。但是，他每次任务KPI完成率都是第一。
+				怪事类
+				怪事本身不重要，后文的解释才是重点(主线)
+			5.【话题转变】小明好懒。但是，他很聪明。
+				语义方向改变
+				对主线的影响:由前后的比重决定
+			6.【让步妥协类】
+				小明好懒。虽然他性格确实挺好，但是这依旧无法掩盖他眼里没活儿的习惯。
+					主线内容+让步妥协+转回主线
+					语义方向不变
+			表示强转的提示词
+				逻辑标志词:引用观点+转折词
+					(but/yet/however/nonetheless/nevertheless/, though
+				功能预判词
+					challenge/refute/question/undermine/call into question/run contrary to/cast doubt on a view
+				位置:段首，段中
+			表示削弱的提示词
+				weaken/qualify
+				逻辑标志词:引用观点+转折词
+					(but/yet/however/nonetheless/nevertheless/, though,
+				位置:段中
+			表示「怪事」的提示词
+				逻辑标志词:事实+转折词
+				功能预判词:describe a paradox/unexpected/phenomenon/surprise/anomaly/puzzle
+				位置:段首
+			表示「话题方向转折」的提示词
+				逻辑标志词:事实/作者观点+转折词
+				(but/yet/however/nonetheless/nevertheless/, though,
+				位置:段首，段中
+
 
 阅读的具体方法
 	变速阅读，快读论据和事实，重读观点，抓住作者观点进行全文的同义替换和意思推断
@@ -162,3 +210,52 @@
 				同一句内:冒号后具体化解释冒号前(句内关系)这里的冒号=forexample
 			高亮句为观点:
 				 考察此P和前一个P之间的关系:支撑or转折(四种)
+	细节题
+		1.纯事实类信息题
+			识别
+				The passage ==**would probably agree with**== which of the following claims (about X)?
+				Each of the following ==is mentioned in== the passage as X ==**EXCEPT**==
+				It can be ==inferred== from the passage ==that== X
+		2.观点类信息题
+			某个观点是什么
+				According to the passage, X would agree that
+				The author of the passage would be most likely to agree with which of the following statements about
+			两个观点的相同/不同之处
+				The passage implies that X attributed which of the following beliefs to Y?
+				The author suggests that historians have done which of the following
+			观点A如何评价观点B(赞同/反对/有限度的赞同)
+				The author of the passage and Y would most likely agree/disagree with which of the following (claims about x)?
+				The author of the passage and those accepting the "proposition" would most likely agree with which of the following?
+		3.逻辑类信息题(&反向逻辑)
+			同向:论点/论据题(加强/削弱推理题)多与因果相关
+			同向:类比逻辑
+			反向:对比逻辑
+			According to the passage, X had which of the following effects for...?Which of the following is most similar to/is most closely analogous to/most closelyparallels X?
+		解决思路
+			题干分析:捕捉题干的“视角”和“逻辑词”提示词，明确信息题类型，提前对选项形成预期
+			定位:
+				视角(精准定位):尤其是文章含两个及以上视角时
+				逻辑词(精准定位):多因果(三类)、对比
+				无任何提示词(精准定位or宽泛定位):优先找上一层级信息(P/I/E)
+			选选项:
+				无任何提示词:如果选项里没有预期的【上一层级信息】:
+					根据内容推(概括小结)
+					回原文找细节
+			注:勿进行过于发散性的推断
+		信息题的推断思路
+			根据逻辑推:
+				本质就是利用文章逻辑推理出文章所默认的一些隐藏信息(某些逻辑成立的必要条件)。
+				可以提前预判答案方向
+			根据内容推
+				单纯挑出一些文章的信息片段，进行严谨但是文章并不在意的推断。
+				不能提前预判答案方向
+	类比推理题
+		识别：analogy/analogous/ most similar to
+		思路:
+			1)根据题干关键词对应回原文
+			2)理解透彻原文意群后，归纳原理
+			3)看选项，识别哪个选项的原理与原文原理一致
+			4)选择原理与原文一致的选项
+
+段落结构模型
+	![[Pasted image 20261228143543.png]]
