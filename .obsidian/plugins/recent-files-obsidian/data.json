@@ -1,6 +1,10 @@
 {
   "recentFiles": [
     {
+      "basename": "总体正交",
+      "path": "总体正交.md"
+    },
+    {
       "basename": "多元线性回归的基本假定",
       "path": "数学建模与统计学/统计学/多元线性回归的基本假定.md"
     },
@@ -9,8 +13,12 @@
       "path": "数学建模与统计学/统计学/多元线性回归的基本假定（合并整理版）.md"
     },
     {
+      "basename": "GRE阅读4",
+      "path": "英语/GRE/GRE阅读4.md"
+    },
+    {
       "basename": "GRE阅读 6",
-      "path": "GRE阅读 6.md"
+      "path": "英语/GRE/GRE阅读 6.md"
     },
     {
       "basename": "GRE阅读 6",
@@ -19,10 +27,6 @@
     {
       "basename": "GRE阅读五",
       "path": "英语/GRE/GRE阅读五.md"
-    },
-    {
-      "basename": "GRE阅读4",
-      "path": "英语/GRE/GRE阅读4.md"
     },
     {
       "basename": "GRE阅读3",
